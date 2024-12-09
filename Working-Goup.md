@@ -41,7 +41,7 @@ Nhóm 7: hieunguyen1912/AppDevelopment
 * Nguyễn Mạnh Trung Hiếu
 * nglthu
 
-Nhóm 8: khanhkong247/Nhom-8
+Nhóm 8: [khanhlong247/Nhom-8](https://github.com/khanhlong247/Nhom-8)
 * Nguyễn Viết Huy
 * Trương Long Khánh
 * Lưu Mai Tuyết
