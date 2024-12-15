@@ -1,4 +1,6 @@
 # Dart
+Purpose: Learn Dart and Apply to the current application
+
 
 dartpad.dartlang.org
 
