@@ -5,6 +5,10 @@ Purpose: Learn Dart and Apply to the current application
 
 ![Learn to code](https://github.com/nglthu/CSE702027_MobileAppDev/demo/LearnCode3.png)
 
+![Learn to code](https://github.com/nglthu/CSE702027_MobileAppDev/demo/LearnCode2.png)
+
+![Learn to code](https://github.com/nglthu/CSE702027_MobileAppDev/demo/learnCode1.png)
+
 
 
 
