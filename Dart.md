@@ -1,13 +1,11 @@
 # Dart
 Purpose: Learn Dart and Apply to the current application
 
-<img src='https://github.com/nglthu/CSE702027_MobileAppDev/demo/LearnCode3.png'>
+<img src="/demo/LearnCode3.png">
 
-![Learn to code](https://github.com/nglthu/CSE702027_MobileAppDev/demo/LearnCode3.png)
+<img src="/demo/LearnCode2.png">
 
-![Learn to code](https://github.com/nglthu/CSE702027_MobileAppDev/demo/LearnCode2.png)
-
-![Learn to code](https://github.com/nglthu/CSE702027_MobileAppDev/demo/learnCode1.png)
+<img src="/demo/LearnCode1.png">
 
 
 
