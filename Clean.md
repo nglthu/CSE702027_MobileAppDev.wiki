@@ -8,3 +8,8 @@ dart pub get
 
 
 rm -r ~/.pub-cache
+
+
+sua loi ^^
+
+flutter pub get --no-example
