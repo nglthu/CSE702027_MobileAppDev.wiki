@@ -3,4 +3,4 @@ cd android
 
 
 cd android
-./gradle clean
+./gradlew clean
