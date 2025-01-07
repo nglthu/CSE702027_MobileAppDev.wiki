@@ -18,3 +18,5 @@ flutter pub remove provider
 flutter pub add provider
 
 save all --> overwrite
+
+flutter pub outdated
