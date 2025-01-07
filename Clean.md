@@ -16,3 +16,5 @@ flutter pub get --no-example
 
 flutter pub remove provider
 flutter pub add provider
+
+save all --> overwrite
