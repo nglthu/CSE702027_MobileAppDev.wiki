@@ -48,26 +48,26 @@ Nhóm 8: [khanhlong247/Nhom-8](https://github.com/khanhlong247/Nhom-8)
 * nglthu
 
 Nhóm 9: 22010189/laptrinhdidong-N05-Nhom9
-Nguyễn Đức Lâm
-Nguyễn Quốc Ngọc
-nglthu
+*Nguyễn Đức Lâm
+*Nguyễn Quốc Ngọc
+*nglthu
 
 Nhóm 10: HongQuan004/Nhomlaptrinh0912
-Nguyễn Hoàng Long
-Nguyễn Hồng Quân
-nglthu
+*Nguyễn Hoàng Long
+*Nguyễn Hồng Quân
+*nglthu
 
 Nhóm 11:Shinz2k4/5-ae-siu-nhan
-Tạ Thành Phú
-Đỗ ĐĂng Minh
-Nguyễn Chí Thanh
-nglthu
+*Tạ Thành Phú
+*Đỗ ĐĂng Minh
+*Nguyễn Chí Thanh
+*nglthu
 
 Nhóm 12:dinhquyn/MobileAppDev_N05_Group12
-Đinh Xuân Quyền
-Phan Văn Tình
-Tạ Văn Thanh
-nglthu
+*Đinh Xuân Quyền
+*Phan Văn Tình
+*Tạ Văn Thanh
+*nglthu
 
 
 
